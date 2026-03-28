@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>$NEVER - Never Give Up</title>
+  <meta name="description" content="$NEVER - Don't stop trying. Never quit. Never give up." />
+  <meta property="og:title" content="$NEVER - Never Give Up" />
+  <meta property="og:description" content="Don't stop trying. Never quit. Never give up." />
+  <meta property="og:image" content="/logo.jpeg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="$NEVER - Never Give Up" />
+  <meta name="twitter:description" content="Don't stop trying. Never quit. Never give up." />
+  <meta name="twitter:image" content="/logo.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="/logo.jpeg" />
+  <link rel="apple-touch-icon" href="/logo.jpeg" />
+  <link rel="stylesheet" href="/src/style.css" />
+  <link rel="stylesheet" href="/src/stars.css" />
+</head>
+<body>
+
+  <!-- ═══════════ PHASE 1: SPLASH ═══════════ -->
+  <section id="phase-splash" class="phase active">
+    <canvas id="star-canvas" aria-hidden="true"></canvas>
+    <div class="splash-content">
+      <h1 class="splash-title">
+        <span class="splash-line" id="line1"></span>
+        <span class="splash-line accent" id="line2"></span>
+      </h1>
+      <button id="btn-enter" class="btn-enter hidden">Enter</button>
+    </div>
+  </section>
+
+  <!-- ═══════════ PHASE 2: MAIN SITE ═══════════ -->
+  <section id="phase-main" class="phase">
+    <canvas id="main-star-canvas" aria-hidden="true"></canvas>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-logo"><img src="/logo.jpeg" alt="$NEVER" class="nav-logo-img" /><span>$NEVER</span></a>
+        <div class="nav-links" id="nav-links">
+          <a id="nav-pump-link" href="#" target="_blank" rel="noopener" class="nav-icon-link" aria-label="Pump.fun">
+            <img src="https://pump.fun/icon.png" alt="Pump.fun" width="20" height="20" />
+          </a>
+          <a id="nav-x-link" href="#" target="_blank" rel="noopener" class="nav-icon-link" aria-label="X / Twitter">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero" class="section hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-logo-wrap">
+          <img src="/logo.jpeg" alt="$NEVER" class="hero-logo-img" />
+        </div>
+        <h1 class="hero-title star-shimmer" id="hero-title"></h1>
+        <p class="hero-tagline hero-fade" id="hero-tagline">Never Give Up.</p>
+        <div class="hero-buttons hero-fade" id="hero-buttons">
+          <a id="btn-buy" href="#" target="_blank" rel="noopener" class="btn btn-primary">Buy $NEVER</a>
+          <button id="btn-copy-ca" class="btn btn-outline">Copy CA</button>
+          <a id="btn-dex" href="#" target="_blank" rel="noopener" class="btn btn-outline">DexScreener</a>
+        </div>
+        <p id="ca-display" class="ca-display hero-fade"></p>
+      </div>
+    </section>
+
+    <!-- MANIFESTO -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title" data-reveal>$NEVER</h2>
+        <div class="manifesto" data-reveal>
+          <p>You've been told to quit. To be realistic. To play it safe. You didn't listen.</p>
+          <p>The boulder rolls back. You push it again. The world counts you out. You show up anyway. That 1% chance everyone else walks past? <em>You fight for it.</em></p>
+          <p>$NEVER is for the ones who are still here. Still pushing. Still unreasonable about what's possible.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ ART SCENES ═══════════ -->
+    <div class="journey">
+
+      <section class="scene scene-full" data-reveal>
+        <img src="/gallery/guts-starry.jpeg" alt="Never give up" class="scene-full-img" loading="lazy" />
+        <div class="scene-full-overlay">
+          <p class="scene-full-text"><span class="scene-line">Still here. Still ready.</span><span class="scene-line"><span class="accent-text">Sword still on his back.</span></span></p>
+        </div>
+      </section>
+
+      <section class="scene scene-split" data-reveal>
+        <div class="scene-split-inner">
+          <div class="scene-img-wrap" data-reveal-left>
+            <img src="/gallery/keep-trying.jpeg" alt="Keep trying" loading="lazy" />
+          </div>
+          <div class="scene-text-wrap" data-reveal-right>
+            <h3 class="scene-heading">Keep Trying.</h3>
+            <p class="scene-body">The boulder rolls back down. You climb again. That's not failure - that's training.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene scene-full" data-reveal>
+        <img src="/gallery/ali.jpeg" alt="Never give up - Ali" class="scene-full-img" loading="lazy" />
+        <div class="scene-full-overlay">
+          <p class="scene-full-text"><span class="scene-line">The world counted him out.</span><span class="scene-line"><span class="accent-text">He didn't hear them.</span></span></p>
+        </div>
+      </section>
+
+      <section class="scene scene-split scene-split-reverse" data-reveal>
+        <div class="scene-split-inner">
+          <div class="scene-img-wrap" data-reveal-right>
+            <img src="/gallery/bury-excuses.jpeg" alt="Bury your excuses" loading="lazy" />
+          </div>
+          <div class="scene-text-wrap" data-reveal-left>
+            <h3 class="scene-heading">Bury Your Excuses.</h3>
+            <p class="scene-body">Nobody wants to hear why you didn't. Drop the weight and move.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene scene-split" data-reveal>
+        <div class="scene-split-inner">
+          <div class="scene-img-wrap" data-reveal-left>
+            <img src="/gallery/sisyphus.jpeg" alt="Sisyphus" loading="lazy" />
+          </div>
+          <div class="scene-text-wrap" data-reveal-right>
+            <h3 class="scene-heading">The Hill Doesn't Shrink.</h3>
+            <p class="scene-body">You just get stronger.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene scene-full" data-reveal>
+        <img src="/gallery/one-percent.jpeg" alt="If there is even a 1% chance, fight" class="scene-full-img" loading="lazy" />
+        <div class="scene-full-overlay">
+          <p class="scene-full-text"><span class="scene-line">If there is even a 1% chance -</span><span class="scene-line"><span class="accent-text">you fight.</span></span></p>
+        </div>
+      </section>
+
+      <section class="scene scene-split scene-split-reverse" data-reveal>
+        <div class="scene-split-inner">
+          <div class="scene-img-wrap" data-reveal-right>
+            <img src="/gallery/everything-possible.jpeg" alt="Everything's possible" loading="lazy" />
+          </div>
+          <div class="scene-text-wrap" data-reveal-left>
+            <h3 class="scene-heading">Everything's Possible.</h3>
+            <p class="scene-body">Stop waiting for someone to tell you it's okay.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene scene-split" data-reveal>
+        <div class="scene-split-inner">
+          <div class="scene-img-wrap" data-reveal-left>
+            <img src="/gallery/whiplash.jpeg" alt="Never give up - Whiplash" loading="lazy" />
+          </div>
+          <div class="scene-text-wrap" data-reveal-right>
+            <h3 class="scene-heading">Not My Tempo?</h3>
+            <p class="scene-body">Then I'll play until it is.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene scene-full" data-reveal>
+        <img src="/gallery/your-dream.jpeg" alt="Your dream" class="scene-full-img" loading="lazy" />
+        <div class="scene-full-overlay">
+          <p class="scene-full-text"><span class="scene-line">Your dream doesn't wait.</span><span class="scene-line"><span class="accent-text">Neither should you.</span></span></p>
+        </div>
+      </section>
+
+      <section class="scene scene-banner" data-reveal>
+        <img src="/banner.jpeg" alt="Never Give Up." loading="lazy" />
+      </section>
+
+      <section class="scene scene-closer" data-reveal>
+        <p class="closer-text">We Never Gave Up.</p>
+      </section>
+
+    </div>
+
+    <!-- TOKENOMICS -->
+    <section id="tokenomics" class="section">
+      <div class="container">
+        <h2 class="section-title" data-reveal>Tokenomics</h2>
+        <div class="tokenomics-stats" data-reveal>
+          <div class="stat-card surface-card">
+            <span class="stat-label">Supply</span>
+            <span class="stat-value">1,000,000,000</span>
+            <span class="stat-sub">Total Supply</span>
+          </div>
+          <div class="stat-card featured surface-elevated">
+            <span class="stat-label">Market Cap</span>
+            <span id="market-cap" class="stat-value">Coming Soon</span>
+            <span class="stat-sub">Live via DexScreener</span>
+          </div>
+          <div class="stat-card surface-card">
+            <span class="stat-label">Tax</span>
+            <span class="stat-value">0 / 0</span>
+            <span class="stat-sub">Buy / Sell</span>
+          </div>
+        </div>
+        <div class="dex-embed-wrap" id="dex-embed-wrap" data-reveal>
+          <div id="dex-placeholder" class="dex-placeholder">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            <p class="dex-placeholder-title">Chart Coming Soon</p>
+            <p class="dex-placeholder-sub">Live DexScreener chart will appear here once $NEVER is live on Solana.</p>
+          </div>
+          <iframe src="about:blank" id="dex-iframe" class="dex-iframe-hidden" style="width:100%;height:500px;border:0;border-radius:var(--radius);"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+      <div class="container">
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <span class="footer-logo">$NEVER</span>
+            <p class="footer-ca" id="footer-ca"></p>
+          </div>
+          <div class="footer-links">
+            <a id="footer-x-link" href="#" target="_blank" rel="noopener" aria-label="X / Twitter">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+        <p class="disclaimer">$NEVER is a meme coin with no intrinsic value or expectation of financial return. This is not financial advice. Trade at your own risk.</p>
+      </div>
+    </footer>
+
+  </section>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

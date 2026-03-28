@@ -1,0 +1,60 @@
+/* ═══════════════════════════════════════════
+   $NEVER — Star & Glow Effects
+   ═══════════════════════════════════════════ */
+
+/* Hero title glow — periodic blue pulse (replaces glitch) */
+.star-shimmer {
+  position: relative;
+}
+.star-shimmer::after {
+  content: '';
+  position: absolute;
+  inset: -8px -16px;
+  background: radial-gradient(ellipse at 50% 50%, rgba(59, 130, 246, 0.20), transparent 70%);
+  opacity: 0;
+  animation: title-glow 8s ease-in-out infinite;
+  pointer-events: none;
+  z-index: -1;
+  border-radius: 50%;
+}
+
+@keyframes title-glow {
+  0%, 85% { opacity: 0; }
+  90% { opacity: 1; }
+  95% { opacity: 0.3; }
+  100% { opacity: 0; }
+}
+
+/* Hero logo breathing glow */
+@keyframes breathe {
+  0%, 100% {
+    box-shadow:
+      0 0 20px rgba(59, 130, 246, 0.10),
+      0 0 40px rgba(59, 130, 246, 0.05);
+  }
+  50% {
+    box-shadow:
+      0 0 30px rgba(59, 130, 246, 0.25),
+      0 0 60px rgba(59, 130, 246, 0.12);
+  }
+}
+
+.hero-logo-img {
+  animation: breathe 4s ease-in-out infinite;
+}
+
+/* Main site canvas star background */
+#main-star-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  #main-star-canvas { display: none; }
+  .scene-line { transition: none !important; opacity: 1 !important; transform: none !important; }
+}
